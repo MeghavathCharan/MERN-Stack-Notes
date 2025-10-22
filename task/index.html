@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FreshKart – Online Grocery Store</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+  <!-- HEADER: Logo left, nav top right -->
+  <header class="site-header">
+    <div class="container header-top">
+      <a class="brand" href="index.html">
+        <img src="freshkart-logo.svg" alt="FreshKart Logo" class="brand-logo" />
+        <span class="brand-name"></span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a class="active" href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="offers.html">Offers</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a class="btn btn-sm btn-ghost" href="login.html">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Moving tagline -->
+    <div class="tagline-marquee">
+      <p>FreshKart – Farm Fresh Groceries Delivered Daily • Seasonal Picks • Honest Pricing •</p>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1>Farm-fresh groceries delivered daily</h1>
+        <p>Seasonal produce, dairy & pantry picks at honest prices.</p>
+        <div class="actions">
+          <a href="products.html" class="btn">Shop Now</a>
+          <a href="offers.html" class="btn btn-ghost">View Offers</a>
+        </div>
+      </div>
+      <div class="hero-art"></div>
+    </div>
+  </section>
+
+  <!-- SHOP BY CATEGORY -->
+  <section class="section categories">
+    <div class="container">
+      <h2 class="section-title">Shop by Category</h2>
+      <div class="carousel-wrapper draggable">
+        <div class="carousel-track">
+          <a class="card cat" href="#"><img src="vegetables.webp"><h3>Vegetables</h3></a>
+          <a class="card cat" href="#"><img src="fruits.png"><h3>Fruits</h3></a>
+          <a class="card cat" href="#"><img src="Dairy-Products.webp"><h3>Dairy</h3></a>
+          <a class="card cat" href="#"><img src="meat.jpg"><h3>Meat</h3></a>
+          <a class="card cat" href="#"><img src="snacks.jpg"><h3>Snacks</h3></a>
+          <a class="card cat" href="#"><img src="beverages.webp"><h3>Beverages</h3></a>
+          <a class="card cat" href="#"><img src="choc.jpg"><h3>Chocolate</h3></a>
+          <!-- duplicate for looping -->
+          <a class="card cat" href="#"><img src="vegetables.webp"><h3>Vegetables</h3></a>
+          <a class="card cat" href="#"><img src="fruits.png"><h3>Fruits</h3></a>
+          <a class="card cat" href="#"><img src="Dairy-Products.webp"><h3>Dairy</h3></a>
+          <a class="card cat" href="#"><img src="meat.jpg"><h3>Meat</h3></a>
+          <a class="card cat" href="#"><img src="snacks.jpg"><h3>Snacks</h3></a>
+          <a class="card cat" href="#"><img src="beverages.webp"><h3>Beverages</h3></a>
+          <a class="card cat" href="#"><img src="choc.jpg"><h3>Chocolate</h3></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FRESH PICKS -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Fresh Picks</h2>
+      <div class="carousel-wrapper draggable">
+        <div class="carousel-track">
+          <div class="card product"><img src="cherry Tomatoes.avif"><div class="p-body"><h3>Cherry Tomatoes</h3><p class="price">₹120</p></div></div>
+          <div class="card product"><img src="Organic Spinach.webp"><div class="p-body"><h3>Spinach</h3><p class="price">₹45</p></div></div>
+          <div class="card product"><img src="Farm Eggs.jpg"><div class="p-body"><h3>Eggs</h3><p class="price">₹95</p></div></div>
+          <div class="card product"><img src="Alphonso Mangoes.webp"><div class="p-body"><h3>Mangoes</h3><p class="price">₹220</p></div></div>
+          <div class="card product"><img src="Broccoli.webp"><div class="p-body"><h3>Broccoli</h3><p class="price">₹60</p></div></div>
+          <div class="card product"><img src="Milk.jpg"><div class="p-body"><h3>Milk</h3><p class="price">₹55</p></div></div>
+          <div class="card product"><img src="Honey.jpg"><div class="p-body"><h3>Honey</h3><p class="price">₹180</p></div></div>
+          <!-- duplicate for looping -->
+          <div class="card product"><img src="cherry Tomatoes.avif"><div class="p-body"><h3>Tomatoes</h3><p class="price">₹120</p></div></div>
+          <div class="card product"><img src="Organic Spinach.webp"><div class="p-body"><h3>Spinach</h3><p class="price">₹45</p></div></div>
+          <div class="card product"><img src="Farm Eggs.jpg"><div class="p-body"><h3>Eggs</h3><p class="price">₹95</p></div></div>
+          <div class="card product"><img src="Alphonso Mangoes.webp"><div class="p-body"><h3>Mangoes</h3><p class="price">₹220</p></div></div>
+          <div class="card product"><img src="Broccoli.webp"><div class="p-body"><h3>Broccoli</h3><p class="price">₹60</p></div></div>
+          <div class="card product"><img src="Milk.jpg"><div class="p-body"><h3>Milk</h3><p class="price">₹55</p></div></div>
+          <div class="card product"><img src="Honey.jpg"><div class="p-body"><h3>Honey</h3><p class="price">₹180</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><h4>FreshKart</h4><p>Quality groceries with transparent pricing.</p></div>
+      <div><h4>Quick Links</h4><ul><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Get Updates</h4><a class="btn btn-sm btn-ghost" href="register.html">Create Account</a></div>
+    </div>
+    <div class="container footer-bar">© 2025 FreshKart. All rights reserved.</div>
+  </footer>
+
+  <script src="js/carousel.js"></script>
+</body>
+</html>

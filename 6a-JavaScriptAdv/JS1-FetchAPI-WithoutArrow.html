@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <title>
+            javaa script programming
+        </title>
+
+        <script>
+            const url = "https://jsonplaceholder.typicode.com/posts"
+
+            fetch(url)
+
+            .then(function(charan){
+                if (!charan.ok){
+                throw new Error("error fetch data : charan");
+            }
+            return charan.json()
+            })
+
+            .then(function(data){
+                console.log("data from the api",data)
+            })
+            .catch(function(error){
+                console.error("hello error : ",error)
+            })
+
+
+
+        </script>
+
+
+
+    </head>
+</html>

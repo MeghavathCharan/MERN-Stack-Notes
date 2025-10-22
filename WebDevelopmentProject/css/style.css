@@ -1,0 +1,120 @@
+/* Base + Theme */
+:root{
+  --brand:#2e7d32;        /* primary green */
+  --brand-2:#4caf50;      /* lighter green */
+  --ink:#1f2937;          /* gray-800 */
+  --muted:#6b7280;        /* gray-500 */
+  --bg:#f9fafb;           /* gray-50 */
+  --card:#ffffff;
+  --ring:rgba(76,175,80,.35);
+  --shadow:0 6px 20px rgba(0,0,0,.08);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.6;
+}
+
+/* Layout helpers */
+.container{
+  max-width:1100px;
+  margin:0 auto;
+  padding:0 16px;
+}
+.section{padding:56px 0}
+.section.narrow{max-width:780px}
+
+/* Header / Nav */
+.site-header{
+  position:sticky; top:0; z-index:10;
+  background:var(--brand);
+  color:#fff;
+  box-shadow:0 1px 10px rgba(0,0,0,.08);
+}
+.header-inner{
+  display:flex; align-items:center; justify-content:space-between;
+  padding:12px 0;
+}
+.brand{display:flex; align-items:center; gap:10px; text-decoration:none; color:#fff}
+.brand-logo{width:42px; height:42px; object-fit:contain; filter:drop-shadow(0 1px 3px rgba(0,0,0,.2))}
+.brand-name{font-weight:700; letter-spacing:.2px}
+
+.main-nav ul{list-style:none; margin:0; padding:0; display:flex; gap:18px; align-items:center}
+.main-nav a{
+  color:#fff; text-decoration:none; font-weight:600; padding:8px 10px; border-radius:8px;
+}
+.main-nav a:hover{background:rgba(255,255,255,.12)}
+.main-nav a.active{background:rgba(255,255,255,.2)}
+
+/* Typography */
+.section-title{margin:0 0 18px; font-size:clamp(1.4rem,2.6vw,2rem)}
+h1,h2,h3,h4{line-height:1.25}
+
+/* Grid + Cards */
+.grid{display:grid; gap:18px}
+.grid-4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+
+.card{
+  background:var(--card);
+  border-radius:14px;
+  box-shadow:var(--shadow);
+  overflow:hidden;
+  transition:transform .15s ease, box-shadow .15s ease;
+}
+.card:hover{transform:translateY(-3px); box-shadow:0 10px 24px rgba(0,0,0,.12)}
+
+.card img{display:block; width:100%; height:180px; object-fit:cover}
+.card.small{padding:18px}
+.card.small h3{margin-top:0}
+
+/* Product card */
+.card.product .p-body{padding:12px 14px}
+.card.product h3{margin:8px 0 6px; font-size:1.05rem}
+.price{font-weight:700; color:var(--brand)}
+
+/* Buttons */
+.btn{
+  display:inline-block; text-decoration:none; cursor:pointer;
+  background:var(--brand); color:#fff;
+  padding:10px 16px; border-radius:10px; font-weight:700; border:2px solid var(--brand);
+  transition:filter .15s ease, transform .05s ease;
+}
+.btn:hover{filter:brightness(1.05)}
+.btn:active{transform:translateY(1px)}
+.btn-ghost{
+  background:transparent; color:#fff; border-color:#fff;
+}
+.btn-sm{padding:8px 12px; font-size:.92rem}
+
+/* Tables */
+.table-wrap{overflow:auto; background:#fff; border-radius:12px; box-shadow:var(--shadow)}
+.table{width:100%; border-collapse:collapse; min-width:640px}
+.table th,.table td{padding:14px 16px; text-align:left; border-bottom:1px solid #eef1f3}
+.table th{background:#f3f7f3; color:#1b4220}
+.good{color:#117a37; font-weight:700}
+
+/* Footer */
+.site-footer{background:#0f1e12; color:#cfe7d3; margin-top:40px}
+.footer-inner{
+  display:grid; gap:20px; grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  padding:28px 0;
+}
+.footer-links{list-style:none; margin:0; padding:0}
+.footer-links a{color:#cfe7d3; text-decoration:none}
+.footer-links a:hover{text-decoration:underline}
+.footer-bar{border-top:1px solid rgba(255,255,255,.12); padding:14px 0; text-align:center; font-size:.9rem}
+
+/* Utilities */
+.muted{color:var(--muted); margin-top:10px}
+
+/* Responsive tweaks */
+@media (max-width:720px){
+  .brand-name{display:none}
+  .card img{height:160px}
+}

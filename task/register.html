@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Register – FreshKart</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/forms.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="freshkart-logo.svg" alt="FreshKart Logo" class="brand-logo" />
+        <span class="brand-name">FreshKart</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="offers.html">Offers</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a class="active" href="register.html">Register</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section narrow">
+    <h1 class="section-title">Create Your Account</h1>
+    <form class="form-card" action="#" method="post" onsubmit="redirectToLogin(event)">
+      <div class="form-field">
+        <label for="fullname">Full Name</label>
+        <input id="fullname" name="fullname" type="text" placeholder="Your name" required />
+      </div>
+      <div class="form-field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required />
+      </div>
+      <div class="form-field">
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" type="tel" placeholder="10-digit number" pattern="[0-9]{10}" />
+      </div>
+      <div class="form-field">
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" placeholder="Pick a username" required />
+      </div>
+      <div class="form-field">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="Create a password" required />
+      </div>
+      <div class="form-field">
+        <label for="confirm">Confirm Password</label>
+        <input id="confirm" name="confirm" type="password" placeholder="Re-enter password" required />
+      </div>
+      <button class="btn" type="submit">Create Account</button>
+      <p class="muted">Already have an account? <a href="login.html">Sign in</a></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bar">© 2025 FreshKart</div>
+  </footer>
+
+  <script>
+    function redirectToLogin(event) {
+      event.preventDefault(); // Stop normal form submission
+      window.location.href = "login.html"; // Redirect to login page
+    }
+  </script>
+</body>
+</html>

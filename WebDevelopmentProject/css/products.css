@@ -1,0 +1,15 @@
+.category-title{
+  margin:32px 0 12px;
+  font-size:1.4rem;
+  color:#103d1a;
+  position:relative;
+}
+.category-title::after{
+  content:"";
+  display:block;
+  width:60px; height:3px;
+  background:#4caf50; margin-top:6px; border-radius:2px;
+}
+
+.card.product img{height:180px}
+.card.product .btn{margin-top:6px}

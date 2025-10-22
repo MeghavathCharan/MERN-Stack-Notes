@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Page</title>
+    <link rel="stylesheet" href="Mystyles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #2980b9, #6dd5fa);
+            color: #333;
+        }
+        header, footer {
+            background-color: #003366;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            background-color: #0055aa;
+            overflow: hidden;
+            text-align: center;
+        }
+        nav li {
+            display: inline-block;
+            margin: 0;
+        }
+        nav a {
+            display: block;
+            padding: 14px 20px;
+            color: white;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background-color: #003366;
+        }
+        section {
+            padding: 20px;
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+        h2 {
+            text-align: center;
+            color: #003366;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        input[type=submit] {
+            background-color: #003366;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 20px;
+        }
+        input[type=submit]:hover {
+            background-color: #0055aa;
+        }
+        table {
+            width: 100%;
+            margin-top: 20px;
+            border-collapse: collapse;
+            text-align: center;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 8px;
+        }
+        progress {
+            width: 100%;
+            height: 20px;
+        }
+        .media {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .media audio, .media video {
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Welcome to Student Tribe Registration</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="Exp14-CSS-Website.html">Home</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+        <li><a href="registration.html">Register</a></li>
+    </ul>
+</nav>
+
+<section>
+    <h2>Register Here</h2>
+
+    <form action="loginsuccess.html">
+
+        <!-- Name with placeholder and autofocus -->
+        <label>First Name:</label>
+        <input type="text" name="fname" placeholder="Enter first name" autofocus required>
+        <label>Last Name:</label>
+        <input type="text" name="lname" placeholder="Enter last name" required>
+
+        <!-- Email using datalist -->
+        <label>Email:</label>
+        <input list="emails" name="email1" placeholder="Select or enter email" required>
+        <datalist id="emails">
+            <option value="charan@gmail.com">
+            <option value="mintu@gmail.com">
+            <option value="srinu@gmail.com">
+            <option value="pragna@gmail.com">
+            <option value="prabha@gmail.com">
+        </datalist>
+
+        <!-- Mobile with pattern -->
+        <label>Mobile Number:</label>
+        <input type="tel" name="mobile" pattern="[0-9]{10}" title="Enter 10 digit number" required>
+
+        <!-- Date of birth -->
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required>
+
+        <!-- Week and month inputs -->
+        <label>Preferred Start Week:</label>
+        <input type="week" name="startweek">
+        <label>Preferred Month:</label>
+        <input type="month" name="startmonth">
+
+        <!-- Burger size using radio buttons -->
+        <label>Burger Size:</label>
+        <input type="radio" name="burgersize" value="S"> Small
+        <input type="radio" name="burgersize" value="M"> Medium
+        <input type="radio" name="burgersize" value="L"> Large
+
+        <!-- Textarea for feedback -->
+        <label>Your Feedback:</label>
+        <textarea name="feedback" rows="5" placeholder="Type your feedback..."></textarea>
+
+        <!-- Progress bar example -->
+        <label>Registration Progress:</label>
+        <progress value="70" max="100"></progress>
+
+        <!-- Media content -->
+        <div class="media">
+            <audio controls>
+                <source src="[iSongs.info] 02 - Monica.mp3" type="audio/mpeg">
+            </audio>
+            <video width="300" height="200" controls>
+                <source src="video.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <!-- Submit -->
+        <input type="submit" value="Register Now">
+    </form>
+
+    
+
+</section>
+
+<footer>
+    <p>&copy; 2025 Student Tribe Learnings. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

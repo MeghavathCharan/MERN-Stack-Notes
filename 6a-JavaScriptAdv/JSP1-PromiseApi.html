@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <title>JavaScript Programming</title>
+    </head>
+    <body>
+        <script>
+            let myPromise = new Promise(function(resolve,reject){
+                let success = true;
+                if(success){
+                    resolve("All good!")
+                }
+                else{
+                    reject("SomeThing Failed")
+                }
+            })
+            myPromise
+            .then(function(results){
+                console.log(results)
+            })
+            .catch(function(err){
+                console.log(err);
+            });
+        </script>
+    </body>
+</html>

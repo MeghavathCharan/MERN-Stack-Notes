@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login – FreshKart</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/forms.css" />
+  <script>
+    function loginValidation() {
+      var username = document.myform.username.value;
+      var password = document.myform.password.value;
+
+      if (username == null || username.trim() === "") {
+        alert("Username can't be blank");
+        return false;
+      } else if (password.length < 6) {
+        alert("Password must be at least 6 characters long");
+        return false;
+      }
+      // If validation passes, form will submit
+      return true;
+    }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="freshkart-logo.svg" alt="FreshKart Logo" class="brand-logo" />
+        <span class="brand-name">FreshKart</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="offers.html">Offers</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a class="active" href="login.html">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section narrow">
+    <h1 class="section-title">Welcome Back</h1>
+    <!-- Added name and onsubmit -->
+    <form class="form-card" name="myform" action="index.html" method="post" onsubmit="return loginValidation()">
+      <div class="form-field">
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" placeholder="Username"  />
+      </div>
+      <div class="form-field">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="Password"  />
+      </div>
+      
+      <button class="btn" type="submit">Sign In</button>
+      <p class="muted">New here? <a href="register.html">Create an account</a></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bar">© 2025 FreshKart</div>
+  </footer>
+</body>
+</html>

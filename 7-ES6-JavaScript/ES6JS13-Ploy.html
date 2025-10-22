@@ -1,0 +1,43 @@
+<html>
+    <head>
+        <title>ES6 ploymorphism Js prorgramming</title>
+    </head>
+    <body>
+        <h1>java Script.....</h1>
+        <script>
+
+            class animal{
+                sound(){
+                    return "some generic sounds"
+                }
+            }
+
+            class dog extends animal{
+                
+                sound(){
+                    return "bow bow"
+                }
+            }
+
+            class cat extends animal{
+                sound(){
+                    return "meow meow"
+                }
+            }
+
+
+            let a = new animal()
+            let d = new dog()
+            let c = new cat()
+
+            let myanimal = [a, d, c]
+
+            for (let i = 0; i<myanimal.length; i++){
+                document.write(" ",myanimal[i].sound()+"<br>")
+            }
+
+
+
+        </script>
+    </body>
+</html>

@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <title>JavaScript Programming</title>
+    </head>
+    <body>
+        <script>
+            let myPromise = new Promise(function(resolve,reject){
+                setTimeout(function(){
+                    resolve("Data loaded after 2 sec !")
+                },2000)
+            })
+            myPromise
+            .then(function(results){
+                console.log(results)
+            })
+            .catch(function(err){
+                console.log(err);
+            });
+        </script>
+    </body>
+</html>

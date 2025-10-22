@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <title> loginpage validation</title>
+        <script>
+            function loginValidation(){
+                var uname = document.myform.username.value;
+                var pass = document.myform.password.value;
+                if (uname==null || uname==""){
+                    alert("name cant be blank");
+                    return false;
+                }
+                else if(pass.length<6){
+                    alert("password must be atleast 6 characters long")
+                    return false
+                }
+            }
+        </script>
+    </head>
+    <body>
+        <h3>login page</h3>
+        <form name="myform" action="loginSuccess.html" onsubmit="return loginValidation()">
+            username = <input type="text" name = "username"><br>
+            password = <input type="password" name = "password"><br>
+            <input type="submit" value="Submit">
+        </form>
+    </body>
+</html>

@@ -1,0 +1,28 @@
+<html>
+    <head>
+        <title>javaScript Programming</title>
+
+    </head>
+    <body>
+        <script>
+            function checkAge(age){
+                if(age<18){
+                    throw "Age must be 18 or older"
+                }
+                return "access granted"
+            }
+            try{
+                let result = checkAge(21)
+                document.write(result)
+
+            }
+            catch(err){
+                document.write("<br>Caught exception ram: ",err)
+            }
+            finally{
+                document.write("<br>End of program..")
+            }
+            
+        </script>
+    </body>
+</html>

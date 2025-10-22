@@ -1,0 +1,60 @@
+<html>
+    <head>
+        <title>ES6 Js prorgramming</title>
+    </head>
+    <body>
+        <h1>java Script.....</h1>
+        <script>
+
+
+
+            class car{
+                constructor (brand){  
+                    this.brand = brand
+                }
+                displayBrand(){
+                    document.write("<br> car brand : ",this.brand)
+                }
+            }
+
+
+
+            class model extends car{
+                constructor (brand, model){
+                    super(brand,model)
+                    this.brand = brand
+                    this.model = model
+                }
+                displayModel(){
+                    document.write("<br> car model : ",this.model)
+                }
+            }
+
+
+
+
+            class variante extends model{
+                constructor (brand, model, variante){
+                    super(brand,model,variante)
+                    this.brand = brand
+                    this.model = model
+                    this.variante = variante
+                }
+                displayVariante(){
+                    document.write("<br> car variante : ",this.variante)
+                }
+            }
+
+
+
+
+            var mycar = new variante("bmw","coupe","x4")
+            mycar.displayBrand()
+            mycar.displayModel()
+            mycar.displayVariante()
+
+
+
+        </script>
+    </body>
+</html>

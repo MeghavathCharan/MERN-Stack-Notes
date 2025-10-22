@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <title>JavaScript Programming</title>
+    </head>
+    <body>
+        <script>
+            function delay(ms){
+                return new Promise(function(resolve){
+                    setTimeout(resolve,ms)
+                })
+            }
+            async function runDemo(){
+                console.log("Anu")
+                await delay(1000)
+                console.log("bhannu")
+                console.log("chandu")
+            }
+            runDemo()
+        </script>
+    </body>
+</html>

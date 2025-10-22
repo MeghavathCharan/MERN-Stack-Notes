@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <title>JavaScript Programming</title>
+    </head>
+    <body>
+        <script>
+            async function getWeather() {
+                try{
+                    let response = await fetch("https://api.open-meteo.com/v1/forecast?latitude=35&longitude=139&hourly=temperature_2m");
+                    let data = await response.json()
+                    console.log("weather data ",data)
+                }
+                catch(error){
+                    console.log("errorr fetch",error)
+                }
+            }
+            getWeather()
+            
+        </script>
+    </body>
+</html>

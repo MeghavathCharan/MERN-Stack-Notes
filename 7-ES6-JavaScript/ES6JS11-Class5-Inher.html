@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <title>ES6 Js prorgramming</title>
+    </head>
+    <body>
+        <h1>java Script.....</h1>
+        <script>
+            class car{
+                brand = "TATA"
+                display(){
+                    document.write("<br> My car name is : ",this.brand)   
+                }
+            }
+            class Myclass extends car {
+                mydata(){
+                    document.write("<br> myclass method")
+                }
+            }
+            var c = new Myclass()      
+            c.display()
+            c.mydata()
+            document.write("<br> my brand is : ",c.brand)
+        </script>
+    </body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pokemon</title>
+</head>
+<body>
+    <input type="text" name="" id="q" placeholder="pikachu">
+    <button id="go">Search</button>
+    <p id="info"> hello </p>
+    <div id="result"></div>
+    <script>
+        const q = document.getElementById("q")
+        const go = document.querySelector("#go")
+        const result = document.querySelector("#result")
+        const info = document.getElementById("info")
+
+        go.addEventListener("click", async function(){
+            const name =  q.value.trim().toLowerCase();
+            result.innerHTML="";
+            info.textContent = "Searching for pokemon species...."
+
+            if(!name ){
+                info.textContent = "please enter any name....!"
+                return
+            }
+            try{
+                const response = await fetch(`https://pokeapi.co/api/v2/pokemon/${encodeURIComponent(name)}`)
+
+                const jsonData = await response.json()
+                console.log(response)
+
+            }catch(error){
+                console.log(error.message)
+            }
+
+            console.log("next Step")
+
+        })
+    </script>
+</body>
+</html>

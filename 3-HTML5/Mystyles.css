@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: white;
+    color: black;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: blue;
+}
+
+ul {
+    list-style: none;
+    background: darkgreen;
+    text-align: center;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+ul li {
+    display: inline-block;
+}
+
+ul li a {
+    display: block;
+    padding: 15px 20px;
+    text-decoration: none;
+    color: white;
+    transition: background 0.3s ease;
+}
+
+ul li a:hover {
+    background: lightblue;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td {
+    border: 1px;
+    padding: 10px;
+    text-align: center;
+}
+
+table th {
+    background-color: green;
+    color: white;
+}
+
+input[type="text"], input[type="password"], textarea, select {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px;
+    border-radius: 4px;
+}
+
+input[type="submit"] {
+    background: darkblue;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+input[type="submit"]:hover {
+    background: lightblue;
+}
+
+input[type="radio"], input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+.footer-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: darkblue;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    color: lightblue;
+}
