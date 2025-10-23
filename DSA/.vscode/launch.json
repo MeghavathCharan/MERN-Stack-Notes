@@ -1,0 +1,91 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "P4",
+            "request": "launch",
+            "mainClass": "P4",
+            "projectName": "DSA MERN ST33_32219415"
+        },
+        {
+            "type": "java",
+            "name": "Array1",
+            "request": "launch",
+            "mainClass": "Array.Array1",
+            "projectName": "DSA MERN ST33_32219415"
+        },
+        {
+            "type": "java",
+            "name": "Array",
+            "request": "launch",
+            "mainClass": "Array.Array",
+            "projectName": "DSA MERN ST33_32219415"
+        },
+        {
+            "type": "java",
+            "name": "StarPattern",
+            "request": "launch",
+            "mainClass": "StarPattern",
+            "projectName": "DSA MERN ST33_32219415"
+        },
+        {
+            "type": "java",
+            "name": "Partten3",
+            "request": "launch",
+            "mainClass": "Partten3",
+            "projectName": "DSA MERN ST33_32219415"
+        },
+        {
+            "type": "java",
+            "name": "Amstrong",
+            "request": "launch",
+            "mainClass": "Amstrong",
+            "projectName": "DSA MERN ST33_32219415"
+        },
+        {
+            "type": "java",
+            "name": "Arrays1",
+            "request": "launch",
+            "mainClass": "Arrays1",
+            "projectName": "DSA MERN ST33_32219415"
+        },
+        {
+            "type": "java",
+            "name": "Number4",
+            "request": "launch",
+            "mainClass": "Number4",
+            "projectName": "DSA MERN ST33_32219415"
+        },
+        {
+            "type": "java",
+            "name": "Assessment",
+            "request": "launch",
+            "mainClass": "Assessment",
+            "projectName": "DSA MERN ST33_32219415"
+        },
+        {
+            "type": "java",
+            "name": "Charan",
+            "request": "launch",
+            "mainClass": "Charan",
+            "projectName": "DSA MERN ST33_32219415"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "New",
+            "request": "launch",
+            "mainClass": "New",
+            "projectName": "DSA MERN ST33_32219415"
+        }
+    ]
+}
